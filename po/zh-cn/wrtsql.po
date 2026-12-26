@@ -1,0 +1,122 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh_Hans\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Basic Configuration"
+msgstr "基本配置"
+
+msgid "SQL Execution"
+msgstr "执行语句"
+
+msgid "Disconnected"
+msgstr "已断开连接"
+
+msgid "Connection"
+msgstr "连接"
+
+msgid "No connection configured"
+msgstr "尚未配置数据库连接"
+
+msgid "Ready"
+msgstr "就绪"
+
+msgid "Query results will appear here."
+msgstr "SQL 查询结果将在这里显示"
+
+msgid "Fill"
+msgstr "填充"
+
+msgid "Run SQL"
+msgstr "执行 SQL"
+
+msgid "Clear"
+msgstr "清空"
+
+msgid "Elapsed"
+msgstr "耗时"
+
+msgid "Affected rows"
+msgstr "影响行数"
+
+msgid "Statement completed."
+msgstr "SQL 语句执行完成"
+
+msgid "Filled"
+msgstr "已填充"
+
+msgid "Enter an SQL statement first."
+msgstr "请先输入 SQL 语句"
+
+msgid "Configure a database connection first."
+msgstr "请先配置数据库连接"
+
+msgid "RPC returned no result. Check rpcd logs and verify the backend installation."
+msgstr "RPC 未返回结果请检查 rpcd 日志并确认后端安装正确"
+
+msgid "Invalid connection configuration."
+msgstr "数据库连接配置无效"
+
+msgid "Executing..."
+msgstr "正在执行..."
+
+msgid "Completed"
+msgstr "执行完成"
+
+msgid "Execution failed"
+msgstr "执行失败"
+
+msgid "Backend error"
+msgstr "后端错误"
+
+msgid "Cleared"
+msgstr "已清空"
+
+msgid "WrtSQL - SQL Execution"
+msgstr "WrtSQL - 执行语句"
+
+msgid "Select a saved database connection, enter SQL, then click Run SQL."
+msgstr "选择已保存的数据库连接，输入 SQL，然后点击执行 SQL"
+
+msgid "SQL"
+msgstr "SQL"
+
+msgid "Result"
+msgstr "执行结果"
+
+msgid "WrtSQL - Basic Configuration"
+msgstr "WrtSQL - 基本配置"
+
+msgid "Create named database connections and manage reusable SQL statements."
+msgstr "创建命名数据库连接，并管理可重复使用的 SQL 语句"
+
+msgid "DatabaseConfig"
+msgstr "数据库设置"
+
+msgid "Are you sure you want to add a new connection?"
+msgstr "确定要添加新的数据库连接吗？"
+
+msgid "ConnectionName"
+msgstr "连接名称"
+
+msgid "Your custom name"
+msgstr "自定义显示名称"
+
+msgid "A label used to identify this connection in SQL Execution."
+msgstr "用于在 SQL 执行页面识别此连接的名称"
+
+msgid "DatabaseType"
+msgstr "数据库类型"
+
+msgid "IP Address / Host"
+msgstr "IP 地址 / 主机名"
+
+msgid "Port"
+msgstr "端口"
+
+msgid "Username"
+msgstr "用户名"
+
+msgid "Password"
+msgstr "密码"
