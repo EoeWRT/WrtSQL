@@ -688,16 +688,13 @@ export function connect(host, port, user, password, database, timeout) {
     if (!timeout)
         timeout = 5000;
 
-    let sock = socket.create(socket.AF_INET, socket.SOCK_STREAM, 0);
+    let sock = socket.connect(host, port, {
+        family: socket.AF_UNSPEC,
+        socktype: socket.SOCK_STREAM
+    }, 5000);
 
-    if (!sock)
+    if (!sock) 
         die('Socket create failed');
-
-    if (!sock.connect(host, port))
-        die('Socket connect failed: ' + sock.error());
-
-    if (!sock)
-        die('Socket connect failed');
 
     if (!sock.setopt(socket.SOL_SOCKET, socket.SO_RCVTIMEO, {
         sec: 5,
