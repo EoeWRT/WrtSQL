@@ -1,0 +1,11 @@
+config connection 'main'
+        option name 'Default MariaDB connection'
+        option db_type 'mysql'
+        option host '10.0.0.3'
+        option port '3306'
+        option username ''
+        option password ''
+
+config query
+        option name 'Test query'
+        option sql 'SELECT 1;'

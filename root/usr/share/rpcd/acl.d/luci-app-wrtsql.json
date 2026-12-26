@@ -1,0 +1,7 @@
+{
+  "luci-app-wrtsql": {
+    "description": "WrtSQL database management",
+    "read": { "ubus": { "wrtsql": [ "execute" ] } },
+    "write": { "ubus": { "wrtsql": [ "execute" ] } }
+  }
+}

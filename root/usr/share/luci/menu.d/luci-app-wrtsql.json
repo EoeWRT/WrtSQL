@@ -1,0 +1,20 @@
+{
+  "admin/services/wrtsql": {
+    "title": "WrtSQL",
+    "order": 61,
+    "action": { "type": "firstchild" },
+    "depends": { "acl": [ "luci-app-wrtsql" ] }
+  },
+  "admin/services/wrtsql/config": {
+    "title": "Basic Configuration",
+    "order": 10,
+    "action": { "type": "view", "path": "wrtsql/config" },
+    "depends": { "acl": [ "luci-app-wrtsql" ] }
+  },
+  "admin/services/wrtsql/query": {
+    "title": "SQL Execution",
+    "order": 20,
+    "action": { "type": "view", "path": "wrtsql/query" },
+    "depends": { "acl": [ "luci-app-wrtsql" ] }
+  }
+}
